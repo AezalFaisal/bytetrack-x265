@@ -1,0 +1,13 @@
+# Colab already has numpy, scipy, pandas, matplotlib, opencv-python and PyTorch with CUDA.
+# The notebooks install the rest on first run.
+numpy
+scipy
+pandas
+matplotlib
+opencv-python
+torch
+torchvision
+loguru
+thop
+lap
+gdown
